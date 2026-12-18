@@ -4,7 +4,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>AM PROJECT | Digital Creation Studio</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&family=Noto+Sans+Armenian:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -102,7 +101,7 @@ header {
 
 .hero {
   min-height: 100vh;
-  padding: 170px 0 100px;
+  padding: 155px 0 90px;
   display: flex;
   align-items: center;
   position: relative;
@@ -132,15 +131,18 @@ header {
   font-size: 12px;
   letter-spacing: 4px;
   color: var(--gold);
-  margin-bottom: 30px;
+  margin-bottom: 25px;
 }
+
+/* ՓՈՔՐԱՑՎԱԾ ԳԼԽԱՎՈՐ ՎԵՐՆԱԳԻՐ */
 
 .hero h1 {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(48px, 7vw, 94px);
+  font-size: clamp(38px, 5.3vw, 72px);
   font-weight: 500;
-  line-height: 1.08;
-  margin-bottom: 30px;
+  line-height: 1.16;
+  margin-bottom: 25px;
+  max-width: 780px;
 }
 
 .hero h1 span {
@@ -149,11 +151,11 @@ header {
 }
 
 .hero p {
-  font-size: 16px;
+  font-size: 15px;
   line-height: 2;
   max-width: 590px;
   color: #526078;
-  margin-bottom: 40px;
+  margin-bottom: 35px;
 }
 
 .primary-btn {
@@ -162,7 +164,7 @@ header {
   gap: 25px;
   background: var(--navy);
   color: white;
-  padding: 18px 28px;
+  padding: 17px 27px;
   font-size: 13px;
   transition: .35s;
 }
@@ -178,7 +180,7 @@ header {
 
 .hero-bottom {
   position: absolute;
-  bottom: 40px;
+  bottom: 35px;
   left: 6%;
   right: 6%;
   display: flex;
@@ -191,7 +193,7 @@ header {
 /* GENERAL */
 
 section {
-  padding: 110px 0;
+  padding: 100px 0;
 }
 
 .section-label {
@@ -203,9 +205,9 @@ section {
 
 .section-title {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(35px, 5vw, 58px);
+  font-size: clamp(33px, 4.5vw, 55px);
   font-weight: 500;
-  line-height: 1.2;
+  line-height: 1.25;
 }
 
 .section-description {
@@ -415,7 +417,7 @@ section {
 
 .instagram-section {
   background: var(--cream);
-  padding: 95px 20px;
+  padding: 90px 20px;
   text-align: center;
   border-top: 1px solid #e8dfd0;
 }
@@ -549,6 +551,10 @@ footer {
   .process-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .hero h1 {
+    font-size: clamp(36px, 7vw, 55px);
+  }
 }
 
 @media(max-width: 520px) {
@@ -572,14 +578,25 @@ footer {
 
   .hero {
     min-height: 90vh;
+    padding-top: 140px;
+  }
+
+  .hero h1 {
+    font-size: 36px;
+    line-height: 1.25;
   }
 
   .hero p {
-    font-size: 14px;
+    font-size: 13px;
+  }
+
+  .hero-bottom {
+    font-size: 8px;
+    letter-spacing: 1px;
   }
 
   section {
-    padding: 80px 0;
+    padding: 75px 0;
   }
 
   .services-grid,
@@ -623,6 +640,7 @@ footer {
 <section class="hero">
   <div class="container">
     <div class="hero-content">
+
       <div class="eyebrow">WELCOME TO AM PROJECT</div>
 
       <h1>
@@ -640,6 +658,7 @@ footer {
         Բացահայտել մեր ծառայությունները
         <span>↗</span>
       </a>
+
     </div>
   </div>
 
@@ -656,6 +675,7 @@ footer {
 
     <div class="reveal">
       <div class="section-label">01 — ABOUT US</div>
+
       <h2 class="section-title">
         Մենք ստեղծում ենք ավելին, քան պարզապես կայքեր։
       </h2>
@@ -675,6 +695,7 @@ footer {
 
     <div class="reveal">
       <div class="about-number">AM.</div>
+
       <p class="section-description">
         Յուրաքանչյուր նախագիծ մեզ համար նոր պատմություն է։
         Մենք կարևորում ենք մանրուքները, գույների
@@ -693,7 +714,9 @@ footer {
 
     <div class="services-header reveal">
       <div class="section-label">02 — WHAT WE DO</div>
+
       <h2 class="section-title">Մեր ծառայությունները</h2>
+
       <p class="section-description">
         Թվային լուծումներ՝ ստեղծված Ձեր գաղափարները
         իրականություն դարձնելու համար։
@@ -767,7 +790,9 @@ footer {
 
     <div class="reveal">
       <div class="section-label">03 — OUR PROCESS</div>
+
       <h2 class="section-title">Գաղափարից մինչև իրականություն</h2>
+
       <p class="section-description">
         Յուրաքանչյուր նախագիծ անցնում է մտածված
         և կազմակերպված ստեղծագործական ճանապարհ։
@@ -811,7 +836,9 @@ footer {
 
     <div class="reveal">
       <div class="section-label">04 — OUR PROJECTS</div>
+
       <h2 class="section-title">Մեր ստեղծագործական աշխարհը</h2>
+
       <p class="section-description">
         Յուրաքանչյուր նախագիծ անհատական մոտեցման
         և ստեղծագործական աշխատանքի արդյունք է։
